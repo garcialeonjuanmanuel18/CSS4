@@ -1,6 +1,7 @@
 .header{
 background-color:purple;
 color:aliceblue;
+font-family: arial;
 text-align: center;
 display: flex;
 justify-content: center;
@@ -8,8 +9,8 @@ align-items: center;
 height: 100px;
 
 }
-body{
-
+main{
+display:flex;
 }
 .section{
 padding-top:1px;
@@ -22,13 +23,6 @@ border: goldenrod solid 2px;
 background-color:rgb(255, 255, 255);
 margin:20px;
 padding:10px;
-
-}
-.h2{
-
-}
-.p{
-
 }
 .section2{
 display:flex;
@@ -38,8 +32,8 @@ align-items: flex-start;
 }
 .aside{
 background-color:rgb(255, 114, 114);
-width:29%;
-padding-left:1%;
+width:450px;
+padding-left: 20px;
 }
 .footer{
 background-color:black;
