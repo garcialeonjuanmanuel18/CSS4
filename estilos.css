@@ -1,0 +1,52 @@
+.header{
+background-color:purple;
+color:aliceblue;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100px;
+
+}
+body{
+
+}
+.section{
+padding-top:1px;
+padding-bottom: 15px;
+background-color:aquamarine;
+width: 70%;
+}
+.article{
+border: goldenrod solid 2px;
+background-color:rgb(255, 255, 255);
+margin:20px;
+padding:10px;
+
+}
+.h2{
+
+}
+.p{
+
+}
+.section2{
+display:flex;
+justify-content: flex-end;
+align-items: flex-start;
+
+}
+.aside{
+background-color:rgb(255, 114, 114);
+width:29%;
+padding-left:1%;
+}
+.footer{
+background-color:black;
+color:white;
+height:70px;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+}
